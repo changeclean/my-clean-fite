@@ -1,17 +1,41 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>체인지클린</title>
     <link>https://clever-griffin-93819d.netlify.app</link>
     <description>체인지클린 신규 롱테일 청소 정보</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Sep 2026 09:11:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:03:40 +0000</lastBuildDate>
     <item>
       <title>인천 간석동 오피스텔 폐기물청소 당일상담</title>
       <link>https://clever-griffin-93819d.netlify.app/seo-incheon-ganseok-dong-officetel-waste-cleaning-same-day-consult/</link>
       <guid isPermaLink="true">https://clever-griffin-93819d.netlify.app/seo-incheon-ganseok-dong-officetel-waste-cleaning-same-day-consult/</guid>
       <description>인천 간석동 오피스텔 폐기물청소 당일상담 예약 전 확인할 작업 범위와 예상 진행 순서, 현장별 추가 확인사항을 안내합니다.</description>
       <pubDate>Mon, 21 Sep 2026 09:11:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>인천 청소업체 | 입주청소·이사청소 체인지클린</title>
+      <link>https://clever-griffin-93819d.netlify.app/areas/incheon/</link>
+      <guid isPermaLink="true">https://clever-griffin-93819d.netlify.app/areas/incheon/</guid>
+      <description>인천광역시 입주청소, 이사청소, 거주청소와 사무실·상가청소. 11개 구·군 지역별 안내 및 견적 상담.</description>
+    </item>
+    <item>
+      <title>부천 청소업체 | 입주청소·이사청소 체인지클린</title>
+      <link>https://clever-griffin-93819d.netlify.app/areas/bucheon/</link>
+      <guid isPermaLink="true">https://clever-griffin-93819d.netlify.app/areas/bucheon/</guid>
+      <description>경기도 부천시 입주청소, 이사청소, 거주청소와 사무실·상가청소. 3개 구·군 지역별 안내 및 견적 상담.</description>
+    </item>
+    <item>
+      <title>김포 청소업체 | 입주청소·이사청소 체인지클린</title>
+      <link>https://clever-griffin-93819d.netlify.app/areas/gimpo/</link>
+      <guid isPermaLink="true">https://clever-griffin-93819d.netlify.app/areas/gimpo/</guid>
+      <description>경기도 김포시 입주청소, 이사청소, 거주청소와 사무실·상가청소. 주요 읍·면·동 지역별 안내 및 견적 상담.</description>
+    </item>
+    <item>
+      <title>고양 청소업체 | 입주청소·이사청소 체인지클린</title>
+      <link>https://clever-griffin-93819d.netlify.app/areas/goyang/</link>
+      <guid isPermaLink="true">https://clever-griffin-93819d.netlify.app/areas/goyang/</guid>
+      <description>경기도 고양시 입주청소, 이사청소, 거주청소와 사무실·상가청소. 3개 구·군 지역별 안내 및 견적 상담.</description>
     </item>
   </channel>
 </rss>
