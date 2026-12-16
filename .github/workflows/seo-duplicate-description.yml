@@ -1,0 +1,56 @@
+name: ChangeClean duplicate description repair
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seo-duplicate-description.yml'
+      - 'seo_duplicate_description.py'
+permissions:
+  contents: write
+concurrency:
+  group: seo-ctr-update
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reaudit and repair supported duplicate descriptions
+        run: |
+          python -m py_compile seo_duplicate_description.py
+          python seo_duplicate_description.py --apply
+      - name: Validate only existing HTML changed
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          report = json.load(open("duplicate_description_report.json"))
+          entries = subprocess.check_output(["git", "diff", "--name-status", "-z"], text=True).split("\0")
+          changed = entries[:-1]
+          if len(changed) % 2 or any(changed[i] != "M" or not changed[i+1].endswith(".html") for i in range(0,len(changed),2)):
+              raise SystemExit("Unexpected changes")
+          if len(changed)//2 != report["counts"]["descriptions_changed"]:
+              raise SystemExit("Changed file count differs from report")
+          if report["counts"]["duplicate_excess_after"] > report["counts"]["duplicate_excess_before"]:
+              raise SystemExit("Duplicate count increased")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: duplicate-description-report
+          path: duplicate_description_report.json
+          retention-days: 30
+      - name: Commit only verified changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u
+          if git diff --cached --quiet; then
+            echo "No safe metadata-only changes; unresolved pages need content differentiation"
+            exit 0
+          fi
+          git commit -m "클레버 동일 설명문 개선: 실제 페이지 정보 기반"
+          git push origin HEAD:main
