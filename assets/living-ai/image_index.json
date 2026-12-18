@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "total_planned": 300,
+  "total_generated": 4,
+  "images": [
+    {
+      "id": "L031",
+      "category": "water",
+      "category_ko": "수도·누수",
+      "scene": "아파트 수도 계량기 본체와 다이얼을 중심으로 촬영, 숫자는 읽히지 않게",
+      "tags": [
+        "수도요금",
+        "수도계량기",
+        "누수"
+      ],
+      "path": "water/L031.webp",
+      "ai_generated": true,
+      "sha256": "0ecedab95f7522f4b4e8d8a330a1bbad02605fa41fc02b6ab498def44c1042bc",
+      "model": "gpt-image-2",
+      "size": "1536x1024",
+      "quality": "medium",
+      "review_status": "샘플 확인"
+    },
+    {
+      "id": "L032",
+      "category": "water",
+      "category_ko": "수도·누수",
+      "scene": "싱크대 하부장 안 배수관 아래 마른 휴지와 물방울",
+      "tags": [
+        "누수",
+        "배관",
+        "싱크대"
+      ],
+      "path": "water/L032.webp",
+      "ai_generated": true,
+      "sha256": "2016261c49582fedcd303c2986e7af7d93a9c7e71c7d4425b970975828841791",
+      "model": "gpt-image-2",
+      "size": "1536x1024",
+      "quality": "medium",
+      "review_status": "샘플 확인"
+    },
+    {
+      "id": "L033",
+      "category": "water",
+      "category_ko": "수도·누수",
+      "scene": "변기 물탱크 뚜껑이 닫힌 상태에서 물탱크와 변기 전체",
+      "tags": [
+        "변기",
+        "물탱크",
+        "누수"
+      ],
+      "path": "water/L033.webp",
+      "ai_generated": true,
+      "sha256": "7fe1fb2488bbec397383457294141747c54aed93b4d7624794cf6fac7dcc3546",
+      "model": "gpt-image-2",
+      "size": "1536x1024",
+      "quality": "medium",
+      "review_status": "샘플 확인"
+    },
+    {
+      "id": "L046",
+      "category": "bills",
+      "category_ko": "관리비·공과금",
+      "scene": "식탁 위 가상 관리비 고지서 형태의 종이와 계산기, 문자 숫자 읽히지 않게",
+      "tags": [
+        "관리비",
+        "수도요금",
+        "고지서",
+        "공과금"
+      ],
+      "path": "bills/L046.webp",
+      "ai_generated": true,
+      "sha256": "56e1977f502550b2da8473940197938b7ab9f502da996d3ede2c075a3815619c",
+      "model": "gpt-image-2",
+      "size": "1536x1024",
+      "quality": "medium",
+      "review_status": "샘플 확인"
+    }
+  ]
+}
